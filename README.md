@@ -1,5 +1,15 @@
-# 💫 About Me:
- Final Year B.Tech Student passionate about Software Development<br> Currently working on Full Stack Development and Software Projects<br> Looking to collaborate on Open Source and Web Development Projects<br> Seeking opportunities to gain industry experience and contribute to real-world applications<br>Currently learning MERN Stack, Cloud Technologies, and System Design<br>Ask me about Python, Java, JavaScript, MERN Stack, Data Structures, and GitHub<br>Fun fact: I enjoy building projects that solve real-world problems and continuously exploring new technologies.
+
+👋 Hi, I'm Lokitha
+
+AI & Software Developer passionate about building intelligent solutions using Machine Learning, Natural Language Processing, Generative AI, and Full Stack Development.
+
+🔹 Skilled in Python, FastAPI, Streamlit, MERN Stack
+🔹 Experienced in developing AI-powered applications, NLP solutions, and web applications
+🔹 Interested in Artificial Intelligence, Software Engineering, and Generative AI
+🔹 Continuously learning and exploring emerging technologies
+
+📌 Open to opportunities in AI, Software Development, and Generative AI.
+
 
 
 # 💻 Tech Stack:
