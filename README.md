@@ -1,12 +1,12 @@
 
-👋 Hi, I'm Lokitha
+# 👋 Hi, I'm Lokitha
 
 AI & Software Developer passionate about building intelligent solutions using Machine Learning, Natural Language Processing, Generative AI, and Full Stack Development.
 
-🔹 Skilled in Python, FastAPI, Streamlit, MERN Stack
-🔹 Experienced in developing AI-powered applications, NLP solutions, and web applications
-🔹 Interested in Artificial Intelligence, Software Engineering, and Generative AI
-🔹 Continuously learning and exploring emerging technologies
+🔹 Skilled in Python, FastAPI, Streamlit, MERN Stack<br>
+🔹 Experienced in developing AI-powered applications, NLP solutions, and web applications<br>
+🔹 Interested in Artificial Intelligence, Software Engineering, and Generative AI<br>
+🔹 Continuously learning and exploring emerging technologies<br>
 
 📌 Open to opportunities in AI, Software Development, and Generative AI.
 
